@@ -1,0 +1,9 @@
+cyberwave>=0.7.5
+python-dotenv
+opencv-contrib-python
+numpy
+pillow
+djitellopy>=2.5
+anthropic>=2.14
+jsonschema
+pytest
